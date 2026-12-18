@@ -15,6 +15,11 @@ All notable changes to MacFrameGen are listed here. The format follows
 - `scripts/fetch-syphon.sh` builds Syphon.framework from source at a pinned commit; `build.sh` embeds
   it when present and builds without the Syphon output otherwise.
 
+### Fixed
+
+- Colours on Display P3 screens (recent MacBooks, iMac, Studio Display): the output window is now
+  tagged sRGB, the colour space of console video, so the picture no longer looks oversaturated.
+
 ## [0.2.0] - 2026-11-25
 
 ### Added
