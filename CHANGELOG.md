@@ -15,6 +15,11 @@ All notable changes to MacFrameGen are listed here. The format follows
 - `scripts/fetch-syphon.sh` builds Syphon.framework from source at a pinned commit; `build.sh` embeds
   it when present and builds without the Syphon output otherwise.
 
+### Changed
+
+- The capture card you choose is remembered. If it isn't plugged in, MacFrameGen picks one as before
+  (previously a virtual camera such as OBS's could be picked at every launch).
+
 ### Fixed
 
 - Colours on Display P3 screens (recent MacBooks, iMac, Studio Display): the output window is now
